@@ -28,5 +28,6 @@ What distinguishes this query from other more straight forward SQL, is the need 
 	
 	ORDER BY t1.decade
 
+The table resulting from the above query goes into an R application that creates heat maps based on the time-slices and on the taxonomic group.
 
 [1] <https://www.gbif.org/publisher/cdef28b1-db4e-4c58-aa71-3c5238c2d0b5> 
