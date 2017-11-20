@@ -1,4 +1,6 @@
 # Time Sliced Cumulative Coordinate Data
+The goal here is to get data based on [ISSG](https://www.gbif.org/publisher/cdef28b1-db4e-4c58-aa71-3c5238c2d0b5) checklists[1] from GBIF and onto to a map application. 
+The first step is to run the names of one of the ISSG checklists through the GBIF taxonomic name parser and get the taxon keys ready for querying the GBIF occurrence store. 
 
 
 	SELECT *,
@@ -20,3 +22,6 @@
 	)t1
 	
 	ORDER BY t1.decade
+
+
+[1] <https://www.gbif.org/publisher/cdef28b1-db4e-4c58-aa71-3c5238c2d0b5> 
