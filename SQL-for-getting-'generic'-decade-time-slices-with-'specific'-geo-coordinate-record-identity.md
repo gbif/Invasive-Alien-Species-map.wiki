@@ -2,7 +2,7 @@
 The goal here is to get data based on [ISSG](https://www.gbif.org/publisher/cdef28b1-db4e-4c58-aa71-3c5238c2d0b5) checklists[1] from GBIF and onto to a map application. 
 The first step is to run the names of one of the ISSG checklists through the GBIF taxonomic name parser and get the taxon keys ready for querying the GBIF occurrence store. 
 
-The SQL below will pull out time-sliced data based on the sub query SQL that is indented. From the ISSG DwC archive we need tables based the species_profile and distribution files. These are the *default.ias_ie_dist* and *default.speciesprofile* tables in the query. 
+The SQL below will pull out time-sliced data based on the sub query SQL that is indented. From the ISSG DwC archive we need tables based the species_profile and distribution files. These are the *user_DB.ias_ie_dist* and *user_DB.speciesprofile* tables in the query. 
 
 What distinguishes this query from other more straight forward SQL, is the need to have time-slice data cumulatively alongside coordinates, hence the CASE statement. Now, time-slicing and doing cumulative counts is not the issue as 'windowing' queries can accomplish this. Approaching things using windowing you can preserve the identity of the records while at the same time aggregating numbers. However, when there is a generic property (like time-slice) AND a more specific property (such as coordinates) the record identity becomes complex. This means that there can be data in the 1970 decade time-slice that does not show up in the 1980 decade, because a specific coordinate might not have been sampled in that particular decade at all.
 
